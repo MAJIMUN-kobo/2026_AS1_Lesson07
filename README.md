@@ -7,6 +7,10 @@
 >
 > ### 画面遷移
 > - 触れると画面を切り替える（[SceneEventBlock.cs](https://github.com/MAJIMUN-kobo/2026_AS1_Lesson07/blob/main/Assets/_AS1_Lesson07/Scripts/SceneEventBlock.cs)）
+>   
+>   ~~~C#
+>   UnityEngine.SceneManagement.LoadScene()
+>   ~~~
 > 
 > ### その他
 > - Playerの移動処理 ([Player.cs](https://github.com/MAJIMUN-kobo/2026_AS1_Lesson07/blob/main/Assets/_AS1_Lesson07/Scripts/Player.cs))
